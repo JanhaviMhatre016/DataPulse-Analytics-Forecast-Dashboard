@@ -55,7 +55,8 @@ A **Sales vs Profit Scatter Plot** was created to understand the relationship be
 
 This indicates a **moderate positive relationship** between Sales and Profit in the analyzed data.
 
-![Sales vs Profit Correlation](corelation.png)
+<img width="1172" height="432" alt="corelation" src="https://github.com/user-attachments/assets/e5d4f166-4999-4159-b810-06c753f18741" />
+
 
 ### 4. Forecasting – Trend Analysis
 
@@ -63,7 +64,8 @@ Forecasting was performed using Excel's **Trend/Forecast Analysis**.
 
 Historical values were analyzed and future values were projected along with lower and upper confidence bounds.
 
-![Forecast Trend Analysis](Trnd.png)
+<img width="1040" height="527" alt="Trnd" src="https://github.com/user-attachments/assets/36aedfde-f4e4-4be7-b584-6b99b0c0911d" />
+
 
 ### 5. Funnel Chart
 
@@ -93,7 +95,8 @@ An Excel dashboard was created by combining key metrics, filters, charts, and vi
 - MRP analysis
 - Interactive dashboard layout
 
-![Sales Dashboard](dash.png)
+<img width="1200" height="405" alt="dash" src="https://github.com/user-attachments/assets/28fc9b9f-8eb1-4a57-96df-6d1478938fa1" />
+
 
 ---
 
